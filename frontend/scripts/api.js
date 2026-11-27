@@ -1,5 +1,5 @@
-﻿const configuredApiBase = import.meta.env?.VITE_API_BASE_URL;
-export const API_BASE = configuredApiBase || `${window.location.protocol}//${window.location.hostname}:5000/api/v1`;
+const configuredApiBase = import.meta.env?.VITE_API_BASE_URL;
+export const API_BASE = configuredApiBase || 'https://fanora-r1wj.onrender.com/api/v1';
 
 export async function apiRequest(path, { body, token, ...options } = {}) {
   const headers = new Headers(options.headers || {});
