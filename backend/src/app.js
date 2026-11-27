@@ -6,6 +6,7 @@ const mongoSanitize = require('express-mongo-sanitize');
 const hpp = require('hpp');
 const morgan = require('morgan');
 const cookieParser = require('cookie-parser');
+const cors = require('cors')
 
 const env = require('./config/env');
 const corsMiddleware = require('./middleware/cors');
@@ -23,7 +24,7 @@ app.set('trust proxy', 1);
 app.use(helmet());
 
 // 2. Cross-Origin Resource Sharing
-app.use(corsMiddleware);
+app.use(cors());
 
 // 3. HTTP Request Logging (disabled during automated test runs)
 if (env.NODE_ENV !== 'test') {
