@@ -1,0 +1,28 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#8b4513" />
+  <title>Log in | Fanora</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script type="module" src="scripts/auth.js"></script>
+</head>
+<body>
+  <header class="site-header"><div class="container header-content">
+    <a class="logo" href="index.html">Fanora</a>
+    <nav class="nav"><ul><li><a href="index.html">Home</a></li><li><a href="explore.html">Explore creators</a></li><li><a href="register.html">Create account</a></li></ul></nav>
+  </div></header>
+  <main class="auth-section"><section class="auth-card" aria-labelledby="auth-title">
+    <p class="eyebrow">Welcome back</p><h1 id="auth-title">Log in to Fanora</h1>
+    <p class="muted">Pick up where you left off with your favorite creators.</p>
+    <form data-auth-form="login">
+      <label>Email<input name="email" type="email" autocomplete="email" required /></label>
+      <label>Password<input name="password" type="password" autocomplete="current-password" required /></label>
+      <p class="form-status" data-auth-status aria-live="polite"></p>
+      <button class="btn-primary" type="submit">Log in</button>
+    </form>
+    <p class="auth-switch">New to Fanora? <a href="register.html">Create an account</a></p>
+  </section></main>
+</body>
+</html>

@@ -1,0 +1,36 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#8b4513" />
+  <title>Create account | Fanora</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script type="module" src="scripts/auth.js"></script>
+</head>
+<body>
+  <header class="site-header"><div class="container header-content">
+    <a class="logo" href="index.html">Fanora</a>
+    <nav class="nav"><ul><li><a href="index.html">Home</a></li><li><a href="explore.html">Explore creators</a></li><li><a href="login.html">Log in</a></li></ul></nav>
+  </div></header>
+  <main class="auth-section"><section class="auth-card" aria-labelledby="auth-title">
+    <p class="eyebrow">Join Fanora</p><h1 id="auth-title">Create your account</h1>
+    <p class="muted">Follow creators and support the work you love.</p>
+    <form data-auth-form="register" data-auth-status-target>
+      <label>Account type<select name="accountType" data-account-type><option value="fan">Join as a fan</option><option value="creator">Start a creator page</option></select></label>
+      <label>Display name<input name="displayName" autocomplete="name" maxlength="50" required /></label>
+      <label>Username<input name="username" autocomplete="username" minlength="3" maxlength="30" pattern="[A-Za-z0-9_]+" required /><small>Letters, numbers, and underscores.</small></label>
+      <div data-creator-fields hidden>
+        <label>Creator page handle<input name="pageName" minlength="3" maxlength="40" pattern="[a-zA-Z0-9-]+" /><small>Lowercase letters, numbers, and hyphens.</small></label>
+        <label>Category<select name="category"><option value="photography">Photography</option><option value="art">Art</option><option value="music">Music</option><option value="gaming">Gaming</option><option value="writing">Writing</option><option value="education">Education</option><option value="podcast">Podcast</option><option value="video">Video</option><option value="technology">Technology</option><option value="lifestyle">Lifestyle</option><option value="other">Other</option></select></label>
+        <label>Short bio<textarea name="bio" rows="3" maxlength="2000"></textarea></label>
+      </div>
+      <label>Email<input name="email" type="email" autocomplete="email" required /></label>
+      <label>Password<input name="password" type="password" autocomplete="new-password" minlength="8" required /><small>Use upper and lower case letters, a number, and a symbol.</small></label>
+      <p class="form-status" data-auth-status aria-live="polite"></p>
+      <button class="btn-primary" type="submit">Create account</button>
+    </form>
+    <p class="auth-switch">Already have an account? <a href="login.html">Log in</a></p>
+  </section></main>
+</body>
+</html>

@@ -1,0 +1,23 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Creator | Fanora</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script type="module" src="scripts/creator.js"></script>
+</head>
+<body>
+  <header class="site-header"><div class="container header-content">
+    <a class="logo" href="index.html">Fanora</a>
+    <nav class="nav"><ul><li><a href="explore.html">Explore</a></li><li><a href="photographer.html">For creators</a></li><li><a href="login.html">Log in</a></li><li><a href="register.html">Join Fanora</a></li></ul></nav>
+  </div></header>
+  <main class="container directory">
+    <p><a href="explore.html">← Back to creators</a></p>
+    <p class="form-status" data-profile-status aria-live="polite">Loading creator…</p>
+    <section data-profile></section>
+    <section class="profile-section"><h2>Membership tiers</h2><div class="creator-grid" data-tiers></div></section>
+    <section class="profile-section"><h2>Recent posts</h2><div class="post-list" data-posts></div></section>
+  </main>
+</body>
+</html>

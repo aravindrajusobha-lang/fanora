@@ -1,6 +1,5 @@
 # Dependencies
 node_modules/
-package-lock.json
 
 # Environment variables
 .env
@@ -17,6 +16,7 @@ yarn-error.log*
 # Test coverage
 coverage/
 .nyc_output/
+dist/
 
 # IDE & Editor artifacts
 .vscode/
